@@ -86,7 +86,15 @@ export function SiteFooter() {
         </div>
       </div>
       <div className="border-t border-on-primary/10 py-6 text-center text-xs text-on-primary/60">
-        © {new Date().getFullYear()} {company.name}
+        © {new Date().getFullYear()} {company.name} · Webdesign:{" "}
+        <a
+          href="https://websiiite.de/webdesign-ruegen"
+          target="_blank"
+          rel="noopener noreferrer"
+          className="underline hover:text-accent transition-colors"
+        >
+          Websiiite
+        </a>
       </div>
     </footer>
   );
